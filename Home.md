@@ -4,7 +4,7 @@
 
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](hhttps://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)
 ***
 
 [Higher-order functions](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki) in Javascript have their benefits and these are:
